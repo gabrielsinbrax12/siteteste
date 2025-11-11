@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanternas LED de Alta Performance para Reboques e Carretinhas | Sinbrax</title>
+    <meta name="description" content="Modernize suas carretinhas com as lanternas LED premium Sinbrax. Qualidade superior, durabilidade e tecnologia de ponta para montadoras exigentes.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #FFC107;
+        }
+
+        .cta-button {
+            background: #FFC107;
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button:hover {
+            background: #FFD54F;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: white;
+            padding: 120px 20px 80px;
+            margin-top: 70px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 193, 7, 0.1) 0%, transparent 50%);
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .hero-highlight {
+            color: #FFC107;
+            font-weight: 800;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 80px 20px;
+            background: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #000;
+            font-weight: 800;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .benefit-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-left: 4px solid #FFC107;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 193, 7, 0.3);
+            border-left-width: 6px;
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .product-card {
+            border: 3px solid #FFC107;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .product-card:hover {
+            border-color: #000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background: #f0f0f0;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .product-card h3 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .product-features {
+            text-align: left;
+            margin: 20px 0;
+        }
+
+        .product-features li {
+            padding: 8px 0;
+            list-style: none;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .product-features li:before {
+            content: "✓";
+            color: #FFC107;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Social Proof */
+        .social-proof {
+            padding: 80px 20px;
+            background: #000;
+            color: white;
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            color: #FFC107;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        /* Differentials */
+        .differentials {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .differentials-list {
+            max-width: 800px;
+            margin: 50px auto 0;
+        }
+
+        .differential-item {
+            background: #f8f9fa;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #FFC107;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        .differential-item:hover {
+            box-shadow: 0 5px 20px rgba(255, 193, 7, 0.3);
+            transform: translateX(5px);
+        }
+
+        .differential-item h3 {
+            color: #000;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #FFC107 0%, #FFD54F 100%);
+            color: #000;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .cta-button-white {
+            background: #000;
+            color: #FFC107;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button-white:hover {
+            background: #1a1a1a;
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Contact Form */
+        .contact-form {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 50px auto 0;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #000;
+            font-weight: 700;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #FFC107;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Configurator Section */
+        .configurator {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .config-step {
+            margin-bottom: 60px;
+        }
+
+        .step-title {
+            font-size: 1.8rem;
+            color: #000;
+            margin-bottom: 30px;
+            font-weight: 700;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .step-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: #FFC107;
+            border-radius: 2px;
+        }
+
+        /* Trailer Type Buttons */
+        .trailer-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .trailer-btn {
+            background: white;
+            border: 3px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 25px 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .trailer-btn:hover {
+            border-color: #FFC107;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(255, 193, 7, 0.3);
+        }
+
+        .trailer-btn.active {
+            border-color: #FFC107;
+            background: linear-gradient(135deg, #FFC107 0%, #FFD54F 100%);
+            box-shadow: 0 5px 20px rgba(255, 193, 7, 0.4);
+        }
+
+        .trailer-icon {
+            font-size: 3rem;
+        }
+
+        .trailer-name {
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-align: center;
+            color: #000;
+        }
+
+        /* Product Selector */
+        .product-selector {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .product-option {
+            position: relative;
+        }
+
+        .product-option input[type="checkbox"] {
+            position: absolute;
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .product-option label {
+            cursor: pointer;
+            display: block;
+        }
+
+        .product-mini-card {
+            background: white;
+            border: 3px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+        }
+
+        .product-option input[type="checkbox"]:checked + label .product-mini-card {
+            border-color: #FFC107;
+            background: #fffef5;
+            box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+        }
+
+        .product-mini-card:hover {
+            border-color: #FFC107;
+            transform: translateY(-3px);
+        }
+
+        .product-icon {
+            font-size: 2.5rem;
+        }
+
+        .product-mini-name {
+            font-weight: 700;
+            color: #000;
+            font-size: 1rem;
+        }
+
+        .product-mini-desc {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        /* Visualization Area */
+        .visualization-area {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .trailer-preview {
+            background: white;
+            border: 3px solid #FFC107;
+            border-radius: 15px;
+            padding: 40px;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .preview-placeholder {
+            text-align: center;
+        }
+
+        .config-summary {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .config-summary h4 {
+            font-size: 1.5rem;
+            color: #000;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .summary-item {
+            margin-bottom: 15px;
+        }
+
+        .summary-item strong {
+            color: #000;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .summary-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .summary-item li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .summary-item li::before {
+            content: "✓";
+            color: #FFC107;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #000;
+            border: 2px solid #000;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-secondary:hover {
+            background: #000;
+            color: #FFC107;
+        }
+
+        @media (max-width: 968px) {
+            .visualization-area {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .footer-section h3 {
+            color: #FFC107;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ecf0f1;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .footer-section a:hover {
+            color: #FFC107;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">SINBRAX</div>
+            <a href="#contato" class="cta-button">Solicitar Orçamento</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Lanternas LED de Alta Performance para <span class="hero-highlight">Reboques e Carretinhas</span></h1>
+            <p class="subtitle">Modernize sua linha de produção com tecnologia LED de alta performance. Qualidade superior que seus clientes vão perceber.</p>
+            <a href="#contato" class="cta-button" style="font-size: 1.2rem; padding: 15px 40px;">Quero Modernizar o Meu Reboque</a>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Por Que Escolher as Lanternas Sinbrax?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💎</div>
+                    <h3>Qualidade Premium</h3>
+                    <p>Componentes de primeira linha que garantem durabilidade e performance superior em qualquer condição climática.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Tecnologia LED Avançada</h3>
+                    <p>Iluminação mais brilhante e eficiente, com consumo energético reduzido e vida útil até 10x maior.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Alta Resistência</h3>
+                    <p>Proteção IP67/IP68, resistentes a impactos, vibração, água e poeira. Ideais para uso intenso.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Certificação Total</h3>
+                    <p>Produtos certificados pelo INMETRO e em conformidade com todas as normas do CONTRAN.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>Design Moderno</h3>
+                    <p>Estética contemporânea que valoriza suas carretinhas e agrega valor à sua marca.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Suporte Técnico</h3>
+                    <p>Equipe especializada para auxiliar na escolha, instalação e pós-venda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Configurator Section -->
+    <section class="configurator">
+        <div class="container">
+            <h2 class="section-title">Monte Seu Projeto Personalizado</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 50px; color: #555;">Escolha o tipo de carretinha e veja como nossas lanternas ficam aplicadas no seu projeto</p>
+            
+            <!-- Step 1: Tipo de Carretinha -->
+            <div class="config-step">
+                <h3 class="step-title">1. Escolha o Tipo de Carretinha</h3>
+                <div class="trailer-types">
+                    <button class="trailer-btn active" data-type="fazendinha">
+                        <span class="trailer-icon">🚜</span>
+                        <span class="trailer-name">Fazendinha</span>
+                    </button>
+                    <button class="trailer-btn" data-type="animais">
+                        <span class="trailer-icon">🐴</span>
+                        <span class="trailer-name">Transporte de Animais</span>
+                    </button>
+                    <button class="trailer-btn" data-type="jetski">
+                        <span class="trailer-icon">🚤</span>
+                        <span class="trailer-name">Jet Ski / Náutica</span>
+                    </button>
+                    <button class="trailer-btn" data-type="carga">
+                        <span class="trailer-icon">📦</span>
+                        <span class="trailer-name">Carga Geral</span>
+                    </button>
+                    <button class="trailer-btn" data-type="motos">
+                        <span class="trailer-icon">🏍️</span>
+                        <span class="trailer-name">Transporte de Motos</span>
+                    </button>
+                    <button class="trailer-btn" data-type="basculante">
+                        <span class="trailer-icon">🔺</span>
+                        <span class="trailer-name">Basculante</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Escolha de Produtos -->
+            <div class="config-step">
+                <h3 class="step-title">2. Selecione as Lanternas</h3>
+                <div class="product-selector">
+                    <div class="product-option">
+                        <input type="checkbox" id="traseira" checked>
+                        <label for="traseira">
+                            <div class="product-mini-card">
+                                <span class="product-icon">🔴</span>
+                                <span class="product-mini-name">LR477D</span>
+                                <span class="product-mini-desc">FOTO LANTERNA</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="product-option">
+                        <input type="checkbox" id="lateral" checked>
+                        <label for="lateral">
+                            <div class="product-mini-card">
+                                <span class="product-icon">⚪</span>
+                                <span class="product-mini-name">PSX21</span>
+                                <span class="product-mini-desc">FOTO LANTERNA</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="product-option">
+                        <input type="checkbox" id="seta">
+                        <label for="seta">
+                            <div class="product-mini-card">
+                                <span class="product-icon">🔶</span>
+                                <span class="product-mini-name">LR396D</span>
+                                <span class="product-mini-desc">FOTO LANTERNA</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="product-option">
+                        <input type="checkbox" id="placa">
+                        <label for="placa">
+                            <div class="product-mini-card">
+                                <span class="product-icon">💡</span>
+                                <span class="product-mini-name">LR555D</span>
+                                <span class="product-mini-desc">FOTO LANTERNA</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: Visualização -->
+            <div class="config-step">
+                <h3 class="step-title">3. Visualize Seu Projeto</h3>
+                <div class="visualization-area">
+                    <div class="trailer-preview" id="trailerPreview">
+                        <!-- SVG da carretinha será inserido aqui -->
+                        <div class="preview-placeholder">
+                            <p style="font-size: 1.2rem; color: #666;">🚚 Visualização interativa da carretinha com lanternas aplicadas</p>
+                            <p style="margin-top: 10px; color: #999;">A imagem se atualiza conforme você seleciona as opções</p>
+                        </div>
+                    </div>
+                    <div class="config-summary">
+                        <h4>Resumo da Configuração</h4>
+                        <div class="summary-item">
+                            <strong>Tipo:</strong> <span id="summaryType">Fazendinha</span>
+                        </div>
+                        <div class="summary-item">
+                            <strong>Produtos Selecionados:</strong>
+                            <ul id="summaryProducts">
+                                <li>Lanterna Traseira LED</li>
+                                <li>Lanterna Lateral</li>
+                            </ul>
+                        </div>
+                        <div class="summary-item" style="margin-top: 20px; padding-top: 20px; border-top: 2px solid #FFC107;">
+                            <strong style="font-size: 1.2rem;">Interessado nesta configuração?</strong>
+                        </div>
+                        <a href="#contato" class="cta-button" style="width: 100%; text-align: center; margin-top: 15px;">Solicitar Orçamento</a>
+                        <button class="btn-secondary" style="width: 100%; margin-top: 10px;" onclick="window.print()">💾 Salvar Configuração (PDF)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Conheça Toda Nossa Linha</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">🔴</div>
+                    <h3>Lanternas Traseiras LED</h3>
+                    <ul class="product-features">
+                        <li>Freio, lanterna e pisca integrados</li>
+                        <li>Múltiplos tamanhos disponíveis</li>
+                        <li>Instalação plug and play</li>
+                        <li>Garantia estendida</li>
+                    </ul>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">⚪</div>
+                    <h3>Lanternas de Posição</h3>
+                    <ul class="product-features">
+                        <li>Alta visibilidade lateral</li>
+                        <li>Design compacto</li>
+                        <li>Cores: branco, âmbar, vermelho</li>
+                        <li>Fácil fixação</li>
+                    </ul>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🔶</div>
+                    <h3>Setas e Piscas</h3>
+                    <ul class="product-features">
+                        <li>Ângulo de visão otimizado</li>
+                        <li>Flash sincronizado</li>
+                        <li>Baixo consumo energético</li>
+                        <li>Resistência UV</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Números Que Comprovam Nossa Excelência</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>15+</h3>
+                    <p>Anos no Mercado</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Montadoras Atendidas</p>
+                </div>
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>Satisfação dos Clientes</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50.000+</h3>
+                    <p>Lanternas Produzidas/Mês</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentials -->
+    <section class="differentials">
+        <div class="container">
+            <h2 class="section-title">Diferenciais Sinbrax</h2>
+            <div class="differentials-list">
+                <div class="differential-item">
+                    <h3>🏭 Fabricação Nacional</h3>
+                    <p>Produção 100% brasileira com controle rigoroso de qualidade em todas as etapas do processo.</p>
+                </div>
+                <div class="differential-item">
+                    <h3>📦 Estoque Disponível</h3>
+                    <p>Pronta entrega para grandes volumes. Nunca deixe sua linha de produção parar.</p>
+                </div>
+                <div class="differential-item">
+                    <h3>💰 Melhor Custo-Benefício</h3>
+                    <p>Preços competitivos sem comprometer a qualidade. Reduza custos de manutenção e trocas.</p>
+                </div>
+                <div class="differential-item">
+                    <h3>🔧 Customização</h3>
+                    <p>Desenvolvemos soluções personalizadas para atender às necessidades específicas do seu projeto.</p>
+                </div>
+                <div class="differential-item">
+                    <h3>🚚 Logística Eficiente</h3>
+                    <p>Entrega rápida para todo o Brasil com rastreamento em tempo real.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Pronto Para Modernizar Suas Carretinhas?</h2>
+            <p>Solicite um orçamento sem compromisso e descubra como nossas lanternas LED podem agregar valor à sua produção.</p>
+            <a href="#contato" class="cta-button-white">Solicitar Orçamento Agora</a>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form" id="contato">
+        <div class="container">
+            <h2 class="section-title">Solicite Seu Orçamento</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="nome">Nome Completo *</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="empresa">Nome da Empresa *</label>
+                    <input type="text" id="empresa" name="empresa" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone/WhatsApp *</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+                <div class="form-group">
+                    <label for="volume">Volume Mensal Estimado</label>
+                    <select id="volume" name="volume">
+                        <option value="">Selecione uma opção</option>
+                        <option value="50-100">50 a 100 unidades</option>
+                        <option value="100-500">100 a 500 unidades</option>
+                        <option value="500-1000">500 a 1.000 unidades</option>
+                        <option value="1000+">Mais de 1.000 unidades</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem / Detalhes do Projeto</label>
+                    <textarea id="mensagem" name="mensagem"></textarea>
+                </div>
+                <button type="submit" class="cta-button" style="width: 100%; font-size: 1.1rem;">Enviar Solicitação</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sinbrax Indústria</h3>
+                    <p>Fabricante de lanternas LED para implementos rodoviários e agrícolas.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>📞 Telefone: (XX) XXXX-XXXX</p>
+                    <p>📧 E-mail: contato@sinbraxindustria.com</p>
+                    <p>📍 Endereço completo aqui</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Úteis</h3>
+                    <a href="https://sinbraxindustria.com/">Site Institucional</a>
+                    <a href="#produtos">Produtos</a>
+                    <a href="#contato">Orçamento</a>
+                </div>
+            </div>
+            <p style="margin-top: 30px; border-top: 1px solid #34495e; padding-top: 20px;">
+                © 2024 Sinbrax Indústria. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Configurator Logic
+        const trailerTypes = {
+            fazendinha: 'Fazendinha',
+            animais: 'Transporte de Animais',
+            jetski: 'Jet Ski / Náutica',
+            carga: 'Carga Geral',
+            motos: 'Transporte de Motos',
+            basculante: 'Basculante'
+        };
+
+        const products = {
+            traseira: 'Lanterna Traseira LED',
+            lateral: 'Lanterna Lateral',
+            seta: 'Setas Dianteiras',
+            placa: 'Iluminação de Placa'
+        };
+
+        let selectedTrailer = 'fazendinha';
+        let selectedProducts = ['traseira', 'lateral'];
+
+        // Trailer type selection
+        document.querySelectorAll('.trailer-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.trailer-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                selectedTrailer = this.dataset.type;
+                updateSummary();
+            });
+        });
+
+        // Product selection
+        document.querySelectorAll('.product-option input[type="checkbox"]').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                if (this.checked) {
+                    selectedProducts.push(this.id);
+                } else {
+                    selectedProducts = selectedProducts.filter(p => p !== this.id);
+                }
+                updateSummary();
+            });
+        });
+
+        function updateSummary() {
+            document.getElementById('summaryType').textContent = trailerTypes[selectedTrailer];
+            
+            const productsList = document.getElementById('summaryProducts');
+            productsList.innerHTML = '';
+            
+            selectedProducts.forEach(productId => {
+                const li = document.createElement('li');
+                li.textContent = products[productId];
+                productsList.appendChild(li);
+            });
+
+            if (selectedProducts.length === 0) {
+                const li = document.createElement('li');
+                li.textContent = 'Nenhum produto selecionado';
+                li.style.color = '#999';
+                productsList.appendChild(li);
+            }
+        }
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Aqui você pode integrar com seu sistema de envio de e-mail
+            // Por exemplo: EmailJS, FormSubmit, ou seu próprio backend
+            
+            alert('Obrigado pelo contato! Entraremos em contato em breve.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
